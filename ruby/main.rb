@@ -26,6 +26,9 @@ def main
 
   if options[:day] == 1
     result = day1(data)
+  else
+    p "#{options[:day]} is not a valid day"
+    return
   end
 
   p result

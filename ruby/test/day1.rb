@@ -38,4 +38,22 @@ class Day1Test < Test::Unit::TestCase
 
     assert(result == 30, "Expeting a result of 30")
   end
+
+  def test_get_three_least_common
+    data = {1=>10, 2=>7, 3=>12, 4=>20, 5=>2, 6=>3, 7=>4}
+
+    three_least_common = get_three_least_common(data)
+
+    assert((three_least_common.include? 5), "Expecting 5 to be in the least common data") 
+    assert((three_least_common.include? 6), "Expecting 6 to be in the least common data") 
+    assert((three_least_common.include? 7), "Expecting 7 to be in the least common data") 
+  end
+
+  def test_day1Part2
+    data = ["10", "10", "10", "3", "3", "3", "3", "3", "5", "5", "2", "6", "7", "6", "7", "6", "7", "6", "7", "6"]
+
+    result = day1Part2(data)
+
+    assert(result == 100, "Expecting X to be result")
+  end
 end
